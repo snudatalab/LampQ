@@ -1,6 +1,5 @@
 *.pth
 *.pickle
-*.txt
 src/data
 *.ipynb
 src/log
